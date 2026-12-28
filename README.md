@@ -26,6 +26,7 @@ Un beau lecteur Windows pour suivre Apple Music, Spotify et Deezer.
 - **Fenêtre ou bureau** : une vraie fenêtre, le plein écran, ou le lecteur posé sur le bureau.
 - **Vraie file d'attente** : avec Apple Music, les 20 prochains titres environ, en playlist ou non. Un clic passe au titre choisi.
 - **Un clic, un titre** : la file d'attente, les albums et la recherche lancent le titre dans l'application. Un clic sur la barre de lecture ou sur une ligne de paroles y saute.
+- **Favoris et playlists** : « Chercher » montre ceux d'Apple Music, sans connexion. Avec Spotify Premium, il faut relier son compte.
 - **Tout est nommé** : chaque bouton porte son nom et s'explique au survol.
 - **Clips** : des extraits de clips de l'artiste derrière le lecteur, ou en fond d'écran.
 - **Paroles** : synchronisées, avec trois animations : Collage, Karaoké et Net.
@@ -73,7 +74,7 @@ Neuf façons de montrer ta musique. Un bouton suffit pour changer.
 
 ## Vie privée
 
-Pas de compte. Le titre et l'artiste en cours sont envoyés à la recherche d'iTunes, pour les albums et les clips, et à [LRCLIB](https://lrclib.net), pour les paroles. Un titre cliqué pendant que Spotify joue est aussi envoyé à [ListenBrainz](https://listenbrainz.org), pour trouver son lien Spotify. Mudin demande aussi à GitHub s'il existe une nouvelle version. Les réglages restent dans `%APPDATA%\Mudin Restart` et le journal dans `%LOCALAPPDATA%\Mudin Restart`.
+Pas de compte à créer. Les favoris et les playlists d'Apple Music sont lus sur ton PC, sans être envoyés. Relier Spotify est un choix : l'autorisation se donne sur le site de Spotify, Mudin ne voit pas le mot de passe, et elle est rangée chiffrée par Windows. « Site complet » ouvre les vrais sites, et ta connexion reste dans cette fenêtre. Le titre et l'artiste en cours sont envoyés à la recherche d'iTunes, pour les albums et les clips, et à [LRCLIB](https://lrclib.net), pour les paroles. Un titre cliqué pendant que Spotify joue est aussi envoyé à [ListenBrainz](https://listenbrainz.org), pour trouver son lien Spotify. Mudin demande aussi à GitHub s'il existe une nouvelle version. Les réglages restent dans `%APPDATA%\Mudin Restart` et le journal dans `%LOCALAPPDATA%\Mudin Restart`.
 
 ## Crédits
 
