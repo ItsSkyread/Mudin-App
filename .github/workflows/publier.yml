@@ -23,6 +23,6 @@ jobs:
       - name: Créer la release
         run: |
           numero=$(cat envoi/version)
-          gh release create "v$numero" Mudin.exe --target main --title "Mudin $numero" --notes-file envoi/notes.md --latest
+          gh release create "v$numero" Mudin.exe --target main --title "Mudin $numero" --notes-file envoi/notes.md $(test -f envoi/essai && echo "--prerelease --latest=false" || echo "--latest")
       - name: Ranger
         run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/envoi"
