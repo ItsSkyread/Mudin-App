@@ -1,0 +1,28 @@
+name: Publier
+
+# Le fichier arrive en morceaux sur la branche « envoi ». Il est recollé, vérifié et publié, puis la branche disparaît.
+on:
+  push:
+    branches: [envoi]
+
+permissions:
+  contents: write
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recoller et vérifier
+        run: |
+          cat envoi/morceau-* > Mudin.exe
+          echo "$(cat envoi/empreinte)  Mudin.exe" | sha256sum -c
+      - name: Créer la release
+        run: |
+          numero=$(cat envoi/version)
+          gh release create "v$numero" Mudin.exe --target main --title "Mudin $numero" --notes-file envoi/notes.md --latest
+      - name: Ranger
+        run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/envoi"
